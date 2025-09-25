@@ -1,0 +1,17 @@
+# IMDB SQL Project Requirements
+# Core data analysis libraries
+pandas>=1.3.0
+sqlalchemy>=1.4.0
+
+# Visualization libraries
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Network analysis
+networkx>=2.6.0
+
+# Optional: Jupyter notebook support
+jupyter>=1.0.0
+
+# Optional: Web dashboard (for future use)
+streamlit>=1.0.0
